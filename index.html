@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio | Vinayak Muthukumar</title>
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Vinayak</div>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+
+      <!-- Dark Mode Toggle (Inside Menu for Mobile) -->
+      <li class="dark-toggle">
+        <i class="fas fa-moon" id="darkToggle" title="Toggle Dark Mode"></i>
+      </li>
+    </ul>
+
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+  </nav>
+
+  <!-- HERO / HEADER -->
+  <header id="home">
+    <h1 class="fade-in">Vinayak Muthukumar</h1>
+    <p class="fade-in">Web Developer | IT Student</p>
+    <a href="C:\Users\vinay\OneDrive\Desktop\Picsart_25-10-31_23-03-48-602.png" download class="cv-btn zoom-in">
+      <i class="fas fa-download"></i> Download CV
+    </a>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="card reveal">
+      <h2><i class="fas fa-user"></i> About Me</h2>
+      <p>
+        Hi! I’m Vinayak Muthukumar, an IT student passionate about web development,
+        programming, and building user-centric digital solutions.
+        I enjoy working with modern technologies and continuously improving my skills.
+      </p>
+
+      <p>
+        I currently work with HTML, CSS, JavaScript, Node.js, MySQL, and React,
+        and I love transforming ideas into visually appealing and functional applications.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="card reveal">
+      <h2><i class="fas fa-laptop-code"></i> My Projects</h2>
+
+      <div class="project">
+        <h3>ElectoRent</h3>
+
+        <p>
+          ElectoRent is an online platform for renting electronic gadgets and appliances.
+          Users can browse products, check availability, book rentals, and make secure payments.
+        </p>
+
+        <ul>
+          <li><i class="fas fa-check"></i> User-friendly rental platform</li>
+          <li><i class="fas fa-check"></i> Product search & filtering</li>
+          <li><i class="fas fa-check"></i> Secure booking & payments</li>
+          <li><i class="fas fa-check"></i> Admin & inventory management</li>
+        </ul>
+
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript, Node.js, MySQL</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="card reveal">
+      <h2><i class="fas fa-envelope"></i> Contact Me</h2>
+
+      <form action="https://formspree.io/f/xbdlnwnp" method="POST">
+
+        <div class="input-group">
+          <i class="fas fa-user"></i>
+          <input type="text" name="name" placeholder="Your Name" required />
+        </div>
+
+        <div class="input-group">
+          <i class="fas fa-envelope"></i>
+          <input type="email" name="email" placeholder="Your Email" required />
+        </div>
+
+        <div class="input-group">
+          <i class="fas fa-comment"></i>
+          <textarea name="message" placeholder="Your Message" required></textarea>
+        </div>
+
+        <button type="submit" class="cv-btn">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Vinayak Muthukumar</p>
+
+    <div class="social-links">
+      <a href="https://github.com/VinayakMuthukumarNadar" target="_blank" title="GitHub">
+        <i class="fab fa-github"></i>
+      </a>
+
+      <a href="https://www.linkedin.com/in/vinayak-muthukumar-4b2ba4359" target="_blank" title="LinkedIn">
+        <i class="fab fa-linkedin"></i>
+      </a>
+
+      <a href="mailto:vinayakmuthukumar3@gmail.com" title="Email">
+        <i class="fas fa-envelope"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
